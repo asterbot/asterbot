@@ -39,11 +39,24 @@ Hi, I'm Arjun and I'm a current undergraduate student studying CS@University of 
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=asterbot&langs_count=4&theme=light_github" alt="Top Langs" />
 </picture>
 -->
-Hi, I'm Arjun, currently an undergrad CS student at UWaterloo! \
+<!-- Hi, I'm Arjun, currently an undergrad CS student at UWaterloo! \
 I'm a huge nerd about tech - I really enjoy designing and creating new things and exploring the never ending world of technology!
 - You can reach out to me by:
   - [Linkedin](https://www.linkedin.com/in/arjun-sodhi/)
   - [Discord](https://discordapp.com/users/377810036669415425)
   - [Twitter(𝕏)](https://x.com/asterbot01)
 - Check out my personal website: https://asterbot.github.io/
-- Check out my itch.io page: https://asterbot.itch.io/
+- Check out my itch.io page: https://asterbot.itch.io/ -->
+
+### Hi, I'm Arjun :D
+ 
+I make games, apps and things that live too close to the hardware. Here's a year of it, as Tetris:
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/asterbot/asterbot/output/tetris-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/asterbot/asterbot/output/tetris-contribution-graph.svg">
+  <img alt="My GitHub contributions being played as a game of Tetris" src="https://raw.githubusercontent.com/asterbot/asterbot/output/tetris-contribution-graph.svg">
+</picture>
+ 
+<sub>[website](https://asterbot.github.io/) · [games](https://asterbot.itch.io/) · [LinkedIn](https://www.linkedin.com/in/arjun-sodhi/) · [Discord](https://discordapp.com/users/377810036669415425) · [𝕏](https://x.com/asterbot01)</sub>
+ 
