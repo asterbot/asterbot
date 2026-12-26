@@ -1,5 +1,3 @@
-### Hello there!
-
 <!--
 **asterbot/asterbot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -49,7 +47,7 @@ I'm a huge nerd about tech - I really enjoy designing and creating new things an
 - Check out my itch.io page: https://asterbot.itch.io/ -->
 
 ### Hi, I'm Arjun :D
- 
+
 I make games, apps and things that live too close to the hardware. Here's a year of it, as Tetris:
  
 <picture>
@@ -58,5 +56,10 @@ I make games, apps and things that live too close to the hardware. Here's a year
   <img alt="My GitHub contributions being played as a game of Tetris" src="https://raw.githubusercontent.com/asterbot/asterbot/output/tetris-contribution-graph.svg">
 </picture>
  
-<sub>[website](https://asterbot.github.io/) · [games](https://asterbot.itch.io/) · [LinkedIn](https://www.linkedin.com/in/arjun-sodhi/) · [Discord](https://discordapp.com/users/377810036669415425) · [𝕏](https://x.com/asterbot01)</sub>
- 
+#### Reach out to me by:
+
+[![Website](https://img.shields.io/badge/Website-2A9D8F?style=for-the-badge&logo=gnometerminal&logoColor=white)](https://asterbot.github.io/)
+[![Games](https://img.shields.io/badge/Games-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://asterbot.itch.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/arjun-sodhi/)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/377810036669415425)
+[![Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/asterbot01)
