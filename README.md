@@ -44,5 +44,6 @@ I'm a huge nerd about tech - I really enjoy designing and creating new things an
 - You can reach out to me by:
   - [Linkedin](https://www.linkedin.com/in/arjun-sodhi/)
   - [Discord](https://discordapp.com/users/377810036669415425)
+  - [Twitter(𝕏)](https://x.com/asterbot01)
 - Check out my personal website: https://asterbot.github.io/
 - Check out my itch.io page: https://asterbot.itch.io/
